@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" font-family="Helvetica">
+  <rect x="0" y="0" width="400" height="240" fill="#f2ede4"/>
+
+  <rect x="40" y="36" width="320" height="168" fill="#37474f"/>
+
+  <path d="M 200,52 L 108,204 L 292,204 Z" fill="#fff7d6"/>
+
+  <circle cx="200" cy="52" r="6" fill="#ffd54f"/>
+
+  <path d="M 148,132 L 156,140 M 156,132 L 148,140" stroke="#ffd54f" stroke-width="2"/>
+  <path d="M 252,132 L 260,140 M 260,132 L 252,140" stroke="#ffd54f" stroke-width="2"/>
+  <path d="M 176,168 L 184,176 M 184,168 L 176,176" stroke="#ffd54f" stroke-width="2"/>
+  <path d="M 224,168 L 232,176 M 232,168 L 224,176" stroke="#ffd54f" stroke-width="2"/>
+  <path d="M 196,190 L 204,198 M 204,190 L 196,198" stroke="#ffd54f" stroke-width="2"/>
+
+  <rect x="40" y="204" width="320" height="10" fill="#263238"/>
+  <text x="122" y="230" font-size="13" fill="#5d4037">« Pardon et d'espérance »</text>
+</svg>

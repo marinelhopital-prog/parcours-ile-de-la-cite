@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" font-family="Helvetica">
+  <rect x="0" y="0" width="400" height="300" fill="#f2ede4"/>
+
+  <rect x="60" y="60" width="72" height="200" fill="#d9cdb8" stroke="#8d6e63" stroke-width="2"/>
+  <path d="M 76,130 L 76,92 Q 96,68 116,92 L 116,130 Z" fill="#8d6e63"/>
+  <path d="M 76,200 L 76,162 Q 96,138 116,162 L 116,200 Z" fill="#8d6e63"/>
+  <rect x="268" y="60" width="72" height="200" fill="#d9cdb8" stroke="#8d6e63" stroke-width="2"/>
+  <path d="M 284,130 L 284,92 Q 304,68 324,92 L 324,130 Z" fill="#8d6e63"/>
+  <path d="M 284,200 L 284,162 Q 304,138 324,162 L 324,200 Z" fill="#8d6e63"/>
+
+  <rect x="132" y="118" width="136" height="142" fill="#e3d9c6" stroke="#8d6e63" stroke-width="2"/>
+
+  <circle cx="200" cy="158" r="28" fill="#7fa8c9" stroke="#8d6e63" stroke-width="3"/>
+  <line x1="200" y1="130" x2="200" y2="186" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="172" y1="158" x2="228" y2="158" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="180" y1="138" x2="220" y2="178" stroke="#8d6e63" stroke-width="2"/>
+  <line x1="220" y1="138" x2="180" y2="178" stroke="#8d6e63" stroke-width="2"/>
+
+  <circle cx="182" cy="200" r="5" fill="#8d6e63"/>
+  <circle cx="200" cy="200" r="5" fill="#8d6e63"/>
+  <circle cx="218" cy="200" r="5" fill="#8d6e63"/>
+
+  <path d="M 176,260 L 176,222 Q 200,196 224,222 L 224,260 Z" fill="#8d6e63"/>
+  <path d="M 188,260 L 188,236 L 200,224 L 212,236 L 212,260 Z" fill="#5d4037"/>
+
+  <rect x="40" y="260" width="320" height="10" fill="#8d6e63"/>
+</svg>
